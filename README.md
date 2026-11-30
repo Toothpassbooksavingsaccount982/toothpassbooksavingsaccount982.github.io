@@ -1,45 +1,44 @@
 # Pavan Kumar Muppalaneni — ServiceNow Developer & Trainer Portfolio
 
-A responsive, static portfolio website built with HTML, CSS and vanilla JavaScript. It is designed for free hosting with GitHub Pages.
+A premium, responsive static portfolio: HTML, CSS and vanilla JavaScript. No framework and no build step, and it hosts free on GitHub Pages.
+
+**Theme:** a deep blue and green palette inspired by ServiceNow, blended with Vagdevi Technologies indigo and red (the Training section uses the real Vagdevi logo).
 
 ## Files
 
-- `index.html` — website content and page structure
-- `styles.css` — responsive dark creative design
-- `script.js` — mobile navigation, project filters and current year
-- `assets/` — add your own images, resume PDF or other assets here
+```
+index.html                         Content and structure
+styles.css                         Theme, layout, responsive rules
+script.js                          Menu, scroll reveal, typing effect, skill tabs, work filters, copy-email
+assets/vagdevi-logo.png            Original Vagdevi logo (for light backgrounds)
+assets/vagdevi-logo-light.png      White variant used on the dark site
+assets/Pavan_Muppalaneni_Resume.pdf  Downloadable résumé
+```
+
+## Sections
+
+Hero → Stats → About → Certifications (5) → Services (for clients) → Skills (tabbed) → Experience timeline → Selected work (filterable) → Training (Vagdevi) → Contact
 
 ## Publish free with GitHub Pages
 
-1. Sign in to [GitHub](https://github.com/).
-2. Create a **public** repository named exactly `YOUR-GITHUB-USERNAME.github.io`.
-3. Upload `index.html`, `styles.css`, `script.js` and the `assets` folder to the repository root.
-4. Open **Settings → Pages**.
-5. Under **Build and deployment**, choose **Deploy from a branch**.
-6. Select branch `main` and folder `/ (root)`, then save.
-7. Wait for the deployment to finish. Your site will be at `https://YOUR-GITHUB-USERNAME.github.io`.
+1. Create a **public** repo named exactly `YOUR-GITHUB-USERNAME.github.io`.
+2. Upload everything in this folder, including the `assets` folder, to the repo root.
+3. Go to **Settings → Pages → Build and deployment → Deploy from a branch**, choose `main` and `/ (root)`, then click Save.
+4. After 1–2 minutes the site is live at `https://YOUR-GITHUB-USERNAME.github.io`.
 
-## Personalize before publishing
+## Before publishing — check these
 
-Search `index.html` for these items and update them:
+- **Résumé PDF**: it contains your phone number. Upload it only if you want the number public, or replace it with a version that leaves the phone number out.
+- **Client names** (Panasonic, Bank of America): they come from your résumé. Confirm that TCS policy allows you to name them publicly. If it doesn't, replace them with "Global electronics manufacturer" and "US banking client".
+- **Credential links**: add your ServiceNow certification verification URLs to the Certifications section if you have them.
+- **"Open to roles" pill** in the hero: change the text if your availability changes.
 
-- `Pavan Kumar Muppalaneni` — confirm preferred display name.
-- `5.8+` — verify the experience figure and wording against your current resume.
-- Employment dates and contribution bullets — verify exact dates, client naming permissions and claims.
-- LinkedIn URL — confirm it opens your profile.
-- Vagdevi Technologies URL — confirm it is the correct public website.
-- Add a professional email/contact method in the Contact section if you want recruiters to reach you directly.
-- Add your resume PDF to `assets/` and create a visible link to it if desired.
-- Add genuine PDI screenshots and project outcomes. The six project tiles are clearly labeled practice case studies, not claims of completed production deployments.
+## Edit common things
 
-## Important privacy and accuracy checks
-
-- Do not publish client-confidential information, internal screenshots, customer data, credentials, instance URLs or proprietary code.
-- Get permission before using an employer/client logo or naming a client publicly.
-- Only describe a project as completed if you personally implemented it and can explain the design, configuration, testing and outcome.
-- Do not publish personal phone numbers or private email addresses unless you want them publicly visible.
-- The site loads Google Fonts from Google Fonts; the rest of the site is static and does not require a framework or paid service.
+- Rotating hero phrases: the `phrases` array in `script.js`
+- Colors: the `:root` variables at the top of `styles.css`
+- Email: search `pavan.muppalaneni18@gmail.com` in `index.html`
 
 ## Preview locally
 
-Open `index.html` in a browser. For a local development server, use VS Code's Live Server extension or run `python -m http.server 8000` from this folder and visit `http://localhost:8000`.
+Run `python -m http.server 8000` in this folder, then open http://localhost:8000
